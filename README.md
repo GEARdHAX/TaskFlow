@@ -229,8 +229,3 @@ Content-Type: application/json
 ## 🙏 Acknowledgments
 
 Built for the **Global Trend Full Stack Development Internship** assessment.
-
----
-
-**Made with ❤️ using Node.js, Express, MongoDB, and JavaScript**
-"# TaskFlow" 
